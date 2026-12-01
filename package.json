@@ -10,7 +10,8 @@
     "start": "next start",
     "test": "node test/price.test.mjs",
     "test:sku": "node test/sku.test.mjs",
-    "test:eta": "node test/eta.test.mjs"
+    "test:eta": "node test/eta.test.mjs",
+    "test:weight": "node test/weight.test.mjs"
   },
   "dependencies": {
     "next": "16.4.6",
