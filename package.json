@@ -9,7 +9,8 @@
     "build": "next build",
     "start": "next start",
     "test": "node test/price.test.mjs",
-    "test:sku": "node test/sku.test.mjs"
+    "test:sku": "node test/sku.test.mjs",
+    "test:eta": "node test/eta.test.mjs"
   },
   "dependencies": {
     "next": "16.4.6",
