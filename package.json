@@ -15,7 +15,8 @@
     "test:percent": "node test/percent.test.mjs",
     "test:count": "node test/count.test.mjs",
     "test:temp": "node test/temp.test.mjs",
-    "test:pace": "node test/pace.test.mjs"
+    "test:pace": "node test/pace.test.mjs",
+    "test:distance": "node test/distance.test.mjs"
   },
   "dependencies": {
     "next": "16.4.6",
